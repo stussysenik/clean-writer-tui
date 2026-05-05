@@ -1,0 +1,15 @@
+{
+  "name": "senik/clean-writer-tui",
+  "version": "0.1.0",
+  "deps": {
+    "senik/moon-terminal": { "path": "../terminal" },
+    "senik/moon-buffer": { "path": "../buffer" },
+    "senik/moon-syntax": { "path": "../syntax" },
+    "senik/moon-tui": { "path": "../tui" }
+  },
+  "readme": "README.md",
+  "repository": "https://github.com/senik/clean-writer-tui",
+  "license": "MIT",
+  "keywords": ["writing", "typewriter", "editor", "distraction-free"],
+  "description": "Forward-only typewriter TUI. Write without deleting. Markdown syntax highlighting. Strikethrough loop for cleaner prose."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "senik/moon-terminal",
+  "version": "0.1.0",
+  "source": "src",
+  "readme": "README.md",
+  "repository": "https://github.com/senik/moon-terminal",
+  "license": "MIT",
+  "keywords": ["terminal", "tui", "cli", "raw-mode", "ansi"],
+  "description": "Terminal I/O primitives for MoonBit: raw mode, keyboard/mouse events, ANSI rendering."
+}

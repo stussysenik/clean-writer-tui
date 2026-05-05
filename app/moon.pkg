@@ -1,0 +1,10 @@
+import {
+  "senik/moon-terminal" @term,
+  "senik/moon-buffer" @buf,
+  "senik/moon-syntax" @stx,
+  "senik/moon-tui" @tui,
+  "moonbitlang/core/string",
+  "moonbitlang/core/array",
+}
+
+options(is_main: true)

@@ -1,0 +1,7 @@
+members = [
+  "terminal",
+  "buffer",
+  "syntax",
+  "tui",
+  "app",
+]

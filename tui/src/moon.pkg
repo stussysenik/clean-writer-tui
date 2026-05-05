@@ -1,0 +1,7 @@
+import {
+  "senik/moon-terminal" @terminal,
+  "senik/moon-syntax" @syntax,
+  "moonbitlang/core/string",
+  "moonbitlang/core/array",
+  "moonbitlang/core/char",
+}

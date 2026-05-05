@@ -1,0 +1,14 @@
+{
+  "name": "senik/moon-tui",
+  "version": "0.1.0",
+  "source": "src",
+  "deps": {
+    "senik/moon-terminal": { "path": "../terminal" },
+    "senik/moon-syntax": { "path": "../syntax" }
+  },
+  "readme": "README.md",
+  "repository": "https://github.com/senik/moon-tui",
+  "license": "MIT",
+  "keywords": ["tui", "terminal-ui", "event-loop", "viewport"],
+  "description": "Lightweight TUI framework for MoonBit. Event loop, double-buffered rendering, viewport scrolling, widget composition."
+}
